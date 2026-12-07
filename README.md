@@ -2,3 +2,4 @@
 
 A three-minute browser-based vigilance game. Open field_research.html to play. The HTML file contains all JavaScript, CSS, fonts, and game images. No build step or installation is required.
 
+<img width="865" height="502" alt="image" src="https://github.com/user-attachments/assets/71504307-e0fe-4608-bf0f-68cb617e9d91" />
