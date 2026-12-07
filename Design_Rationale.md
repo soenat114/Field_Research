@@ -1,0 +1,7 @@
+# Design Rationale
+
+Field Research turns a three-minute Psychomotor Vigilance Test into a Pokémon photography session. It is designed for students who want to compare their alertness across study sessions. The player watches a clearing through a camera viewfinder and presses the shutter when a dark silhouette appears. Each encounter gives the player a reason to keep watching. At the end of the session, a contact sheet reveals what the player photographed, so the reward arrives when there is time to look away from the clearing.
+
+The design applies Fitts’s Law to the shutter control. Requiring players to click directly on a small Pokémon would make their scores depend partly on how far they had to move the pointer. Here, the entire viewfinder accepts a click or tap, and keyboard users can rest a finger on the space bar. Every encounter requires the same action at the same cue location. Players can therefore respond as soon as they detect the silhouette, before identifying the species.
+
+Each trial uses a random delay between one and four seconds. The game timestamps the cue during a browser animation frame and subtracts that timestamp from the input event timestamp to estimate reaction time in milliseconds. Premature inputs are recorded separately. After play, the session report presents seven vigilance measures alongside the photographs, allowing students to compare their typical response speed, variability, and lapses across sessions.
