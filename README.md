@@ -10,6 +10,6 @@ After each session, players receive a report with seven vigilance metrics and a 
 
 Game link: https://soenat114.github.io/Field_Research/
 
-Demo video:
+Demo video: https://youtu.be/bxcxYz9le5M
 
 <img width="865" height="502" alt="image" src="https://github.com/user-attachments/assets/71504307-e0fe-4608-bf0f-68cb617e9d91" />
